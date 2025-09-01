@@ -5,9 +5,7 @@ Authors@R:
     person("Xiaomin", "Zeng", , "zengxm1021@snnu.edu.cn", role = c("aut", "cre"))
 Description: Simulating tree-ring width based on VS and VS_lite model, 
     including model calibration.
-     
-License: `use_mit_license()`, `use_gpl3_license()` or friends to pick a
-    license
+License: GPL (>= 3)
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.3.2
